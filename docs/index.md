@@ -3,9 +3,9 @@
 layout: home
 
 hero:
-  name: "不知所云"
-  text: "博客，笔记，教程"
-  tagline: My great project tagline
+  name: "不知所云的知识库"
+  text: "文档笔记"
+  tagline: 博客随记
   actions:
     - theme: brand
       text: Markdown Examples
